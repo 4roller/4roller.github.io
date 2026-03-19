@@ -253,7 +253,7 @@ figure.engine:hover::after {
 
 figure.engine img {
     position: relative;
-    top: 75px;
+    top: 25px;
     opacity: 1;
 }
 
