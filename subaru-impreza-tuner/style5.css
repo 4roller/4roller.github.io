@@ -13,8 +13,7 @@ body {
     /* background: #000;
     color: #999; */
     padding: 5px 5px;
-    font-family: Geneva, Verdana, sans-serif;
-    font-weight: 100;
+    font-family: Verdana, sans-serif;
     width: min(400px, calc(88% + 100px));
 }
 
