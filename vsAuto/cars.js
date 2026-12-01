@@ -1053,10 +1053,10 @@ const CARS = {
             {
                 type: 'Light Weight Battery',
                 category: 'weight',
-                manufacturer: "Braille",
-                description: 'Lithum Polymer',
-                weight: -30,
-                cost: 1500,
+                manufacturer: "TYKOOL",
+                description: 'Lithum LiFePo4',
+                weight: -26,
+                cost: 350,
             },
 
             {
@@ -1127,6 +1127,16 @@ const CARS = {
                 power: 3,
                 cost: 200,
             },
+            {
+                type: 'Intake',
+                category: 'intake',
+                manufacturer: "DIY",
+                description: "Helmholtz Resonator",
+                weight: 1,
+                power: 2,
+                cost: 0,
+            },
+
             {
                 type: 'Throttle Body Coolant Bypass',
                 category: 'reliability',
@@ -1398,6 +1408,15 @@ const CARS = {
                 weight: 5,
                 cost: 50,
             },
+            {
+                type: 'Door Stabilizers',
+                category: 'handling',
+                manufacturer: "AISIN",
+                description: 'Door Stabilzers',
+                handling: 1,
+                weight: 0,
+                cost: 50,
+            },
 
             // Suspension
             {
@@ -1619,6 +1638,14 @@ const CARS = {
                 brake: 1,
                 cost: 100,
             },
+           {
+                type: 'Front Pads',
+                category: 'brake',
+                manufacturer: 'Dicxel',
+                description: 'ES 600C',
+                brake: 1.3,
+                cost: 100,
+            },            
             {
                 type: 'Front Pads',
                 category: 'brake',
